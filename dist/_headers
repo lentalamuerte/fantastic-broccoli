@@ -1,0 +1,16 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Content-Security-Policy: default-src 'none'; img-src 'self' data: blob:; media-src blob:; style-src 'unsafe-inline'; script-src 'self'; connect-src https://discord.com https://ipwho.is https://api.ipify.org https://ipapi.co; form-action 'none'; base-uri 'none'; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(self), microphone=(), geolocation=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+  Cross-Origin-Resource-Policy: same-origin
+
+/index.html
+  Cache-Control: no-store, max-age=0
+
+/app.js
+  Cache-Control: no-cache
